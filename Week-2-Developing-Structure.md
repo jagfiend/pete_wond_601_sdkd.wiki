@@ -16,3 +16,4 @@ After much frustration a simple Google search returned the solution. The change 
 
 As a result of this extended trouble shooting the completion of the basic game functionality has rolled over into week 3.
 
+[Week 3...](https://github.com/jagfiend/pete_wond_601_sdkd/wiki/Week-3-Basic-Game-Complete)
