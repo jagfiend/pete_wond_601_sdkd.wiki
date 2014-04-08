@@ -1,6 +1,6 @@
 In line with my project plan I created an SQL database with dummy player and score data. To display the data online, I built a simple PHP webpage that shows the top 100 scores from the database.
 
-<< add image of webpage >>
+![Webpage](https://raw.githubusercontent.com/jagfiend/pete_wond_601_sdkd/master/pw_wiki_assets/001_webpage.png)
 
 Investigation into support libraries for developing Android games showed there were a number of options of which libGDX looked to be the most impressive. In particular the facilitation of simultaneous development for Android, iOS and HTML5 from a single Java project source file! However, as a relative noob to Java development, let alone game frameworks I decided to implement the framework code outlined in the book Beginning Android Games (2nd Edition). Coauthored by libGDX creator Mario Zechner I felt this would give me a better understanding of the principles of the gaming framework and in turn make the development of my simple game even simpler.
 
