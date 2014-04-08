@@ -8,4 +8,6 @@ This choice impacts the proposal design, as the game framework is a Java-centric
 
 << add some images here innit >>
 
-At this point I am slightly ahead of schedule, which gives me time in week 2 to work on getting the game functioning within the local application context and develop the PHP CRUD code further that will link the app and database together. 
+At this point I am slightly ahead of schedule, which gives me time in week 2 to work on getting the game functioning within the local application context and develop the PHP CRUD code further that will link the app and database together.
+
+[Week 2...](https://github.com/jagfiend/pete_wond_601_sdkd/wiki/Week-2-Developing-Structure) 
