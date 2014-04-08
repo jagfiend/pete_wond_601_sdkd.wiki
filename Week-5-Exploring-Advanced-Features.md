@@ -1,1 +1,3 @@
 add words and images...
+
+[Week 6...](https://github.com/jagfiend/pete_wond_601_sdkd/wiki/Week-6-Delivery-&-Review)
