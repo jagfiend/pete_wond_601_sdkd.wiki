@@ -4,7 +4,7 @@ This wiki contains an overview of the project plan and technical development dia
 
 The wiki contents are:
 
-- Original Project Concept & Overview
+[1. Original Project Concept & Overview](https://github.com/jagfiend/pete_wond_601_sdkd/wiki/1.-Original-Project-Concept-&-Overview)
 - Foundation Phase
 - Game Development Phase
 - Project Conclusion
